@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda online de productos. Compra fácil y seguro.">
+  <meta name="keywords" content="tienda, e-commerce, productos, compra online">
+  <title>Mi Tienda Online</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Mi Tienda Online</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#reseñas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#carrito">Carrito (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio">
+      <h2>Bienvenido a nuestra tienda</h2>
+      <p>Encuentra los mejores productos al mejor precio.</p>
+      <!-- Multimedia de ejemplo -->
+      <img src="https://via.placeholder.com/800x300?text=Banner+de+la+Tienda" alt="Banner promocional de la tienda">
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS -->
+    <section id="productos">
+      <h2>Productos</h2>
+      <div id="productos-container" class="productos-grid">
+        <!-- Los productos se cargarán aquí con JavaScript -->
+        <p>Cargando productos...</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN RESEÑAS -->
+    <section id="reseñas">
+      <h2>Reseñas de clientes</h2>
+      <div class="reseñas-grid">
+        <div class="reseña">
+          <p>"Excelente calidad y entrega rápida."</p>
+          <strong>- Ana G.</strong>
+        </div>
+        <div class="reseña">
+          <p>"Muy recomendable. Volveré a comprar."</p>
+          <strong>- Carlos M.</strong>
+        </div>
+        <div class="reseña">
+          <p>"Buena atención al cliente."</p>
+          <strong>- Laura P.</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CARRITO -->
+    <section id="carrito">
+      <h2>Tu Carrito</h2>
+      <div id="carrito-items">
+        <p>El carrito está vacío.</p>
+      </div>
+      <p><strong>Total: $<span id="carrito-total">0.00</span></strong></p>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="form-contacto" action="https://formspree.io/f/TU_CODIGO_AQUI" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="mensaje-formulario"></p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Mi Tienda Online. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
